@@ -1,0 +1,40 @@
+.todo-table-wrapper {
+  width: 100%;
+  background-color: white;
+  border: 2px solid #333;
+  position: relative;
+}
+
+.todo-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.todo-table th {
+  background-color: #fff;
+  padding: 18px 20px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 2px solid #333;
+  font-size: 16px;
+  position: relative;
+}
+
+.todo-table td {
+  padding: 18px 20px;
+  border-bottom: 1px solid #ddd;
+  font-size: 15px;
+  color: #333;
+  position: relative;
+  vertical-align: middle;
+}
+
+.todo-table tr {
+  position: relative;
+}
+
+.todo-table tr:hover {
+  background-color: #fafafa;
+}
